@@ -4,3 +4,14 @@ langchain-openai
 langchain-groq
 python-dotenv
 langchain-google-genai
+
+
+langchain-core
+openai
+langchain-anthropic
+google-generativeai
+langchain-huggingface
+transformers
+huggingface-hub
+numpy
+scikit-learn

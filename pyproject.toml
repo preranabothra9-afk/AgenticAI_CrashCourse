@@ -17,6 +17,7 @@ dependencies = [
     "langchain-openai>=1.7.2",
     "python-dotenv>=1.2.4",
     "sentence-transformers>=6.3.0",
+    "streamlit>=1.65.0",
     "torch>=2.14.1",
     "transformers>=5.20.2",
 ]
